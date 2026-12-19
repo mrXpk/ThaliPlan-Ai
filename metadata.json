@@ -1,0 +1,6 @@
+{
+  "name": "ThaliPlan AI",
+  "description": "Hyper-local Nepali meal planner and budget nutrition copilot powered by AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
